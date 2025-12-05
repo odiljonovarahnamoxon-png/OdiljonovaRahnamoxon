@@ -1,0 +1,688 @@
+<!--
+  README: Personal Website Template
+  ==================================
+  
+  INSTRUCTIONS FOR SAVING FILES:
+  1. Save this file as "index.html" in the folder you opened
+  2. Save the stylesheet as "styles.css" in the same folder
+  3. Save the JavaScript as "script.js" in the same folder
+  4. Create an "assets" folder in the same directory for images
+  5. Add your images: project-1.jpg, project-2.jpg, project-3.jpg to the assets/ folder
+  6. Open index.html in your web browser to preview
+  
+  PERSONALIZATION:
+  - Replace [Your Name] with your actual name
+  - Replace [Short tagline] with your tagline
+  - Replace [Short bio] with your biography
+  - Replace [your@example.com] with your email
+  - Replace [https://instagram.com/yourhandle] with your Instagram URL
+  - Replace [https://t.me/yourhandle] with your Telegram URL
+  - Replace placeholder project images with your actual portfolio images
+  - Update structured data (JSON-LD) with your real information
+  
+  STYLING:
+  - All styles are in styles.css (external stylesheet)
+  - Theme colors can be customized via CSS variables at the top of styles.css
+  
+  ACCESSIBILITY:
+  - Keyboard navigation supported
+  - ARIA labels included
+  - Screen reader friendly
+  - Skip-to-content link available
+-->
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- SEO Meta Tags -->
+    <title>Rahnamo Odiljonova - Personal Portfolio & Professional Website</title>
+    <meta name="description" content="Personal portfolio website of Rahnamo Odiljonova - Applied Mathematics Student & Creative Designer. View my projects, skills, and get in touch.">
+    <meta name="keywords" content="portfolio, applied mathematics, designer, Rahnamo Odiljonova, Python, CorelDRAW, Photoshop">
+    <meta name="author" content="Rahnamo Odiljonova">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com/">
+    <meta property="og:title" content="Rahnamo Odiljonova - Personal Portfolio">
+    <meta property="og:description" content="Applied Mathematics Student & Creative Designer - View my portfolio and projects">
+    <meta property="og:image" content="photo_2025-12-02_14-04-24.jpg">
+    
+    <!-- Twitter Card -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yourwebsite.com/">
+    <meta property="twitter:title" content="Rahnamo Odiljonova - Personal Portfolio">
+    <meta property="twitter:description" content="Applied Mathematics Student & Creative Designer">
+    <meta property="twitter:image" content="photo_2025-12-02_14-04-24.jpg">
+    
+    <!-- Favicon -->
+    <!-- TODO: Add favicon.ico to root and uncomment:
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    -->
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Rahnamo Odiljonova",
+      "jobTitle": "Applied Mathematics Student & Creative Designer",
+      "email": "odiljonovarahnamoxon@gmail.com",
+      "url": "https://yourwebsite.com",
+      "sameAs": [
+        "https://instagram.com/odiljonova.0511"
+      ],
+      "image": "photo_2025-12-02_14-04-24.jpg"
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to Content Link (Accessibility) -->
+    <a href="#main-content" class="skip-link">Asosiy kontentga o'tish</a>
+    
+    <!-- Header & Navigation -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="nav__container">
+                <a href="#home" class="nav__logo" aria-label="Home">Rahnamo</a>
+                
+                <!-- Mobile Hamburger Button -->
+                <button 
+                    class="nav__toggle" 
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+                    <span class="nav__toggle-line"></span>
+                    <span class="nav__toggle-line"></span>
+                    <span class="nav__toggle-line"></span>
+                </button>
+                
+                <!-- Navigation Menu -->
+                <ul class="nav__menu" id="nav-menu" role="menubar">
+                    <li role="none"><a href="#home" role="menuitem" class="nav__link">Bosh sahifa</a></li>
+                    <li role="none"><a href="#about" role="menuitem" class="nav__link">Men haqimda</a></li>
+                    <li role="none"><a href="#skills" role="menuitem" class="nav__link">Ko'nikmalar</a></li>
+                    <li role="none"><a href="#portfolio" role="menuitem" class="nav__link">Portfolio</a></li>
+                    <li role="none"><a href="#testimonials" role="menuitem" class="nav__link">Izohlar</a></li>
+                    <li role="none"><a href="#contact" role="menuitem" class="nav__link">Bog'lanish</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero" aria-labelledby="hero-heading">
+            <div class="hero__container">
+                <h1 id="hero-heading" class="hero__title">Rahnamo Odiljonova</h1>
+                <p class="hero__tagline">Amaliy Matematika Talabasi va Ijodiy Dizayner</p>
+                <div class="hero__cta">
+                    <a href="#portfolio" class="btn btn--primary">Portfolioni ko'rish</a>
+                    <a href="#contact" class="btn btn--secondary">Bog'lanish</a>
+                    <a href="assets/cv.pdf" class="btn btn--secondary" download>CV yuklab olish</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="about" aria-labelledby="about-heading">
+            <div class="container">
+                <h2 id="about-heading" class="section__title">Men haqimda</h2>
+                <div class="about__content">
+                    <div class="about__image-wrapper">
+                        <img 
+                            src="photo_2025-12-02_14-04-24.jpg" 
+                            alt="Profile photo of Rahnamo Odiljonova"
+                            class="about__image"
+                            loading="lazy"
+                            width="400"
+                            height="400">
+                    </div>
+                    <div class="about__text">
+                        <p class="about__bio">Men Rahnamo Odiljonova, amaliy matematika yo'nalishi talabasi va ijodiy dizayner bo'lib ishlayapman. Mening asosiy qiziqishlarim matematika, dasturlash va grafik dizayn sohalarida.</p>
+                        <p class="about__bio">Men professional darajada Excel, Word, Python, CorelDRAW va Photoshop dasturlarida ishlash ko'nikmalariga egaman. Matematik muammolarni yechish, ma'lumotlarni tahlil qilish va vizual dizayn yaratish mening kuchli tomonlarim.</p>
+                        <p class="about__bio">Mening maqsadim - bilimlarimni amaliy loyihalarda qo'llash va doimiy ravishda o'z ko'nikmalarimni rivojlantirish. Dasturlash va dizaynni birlashtirib, innovatsion yechimlar yaratishga intilaman.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="skills" aria-labelledby="skills-heading">
+            <div class="container">
+                <h2 id="skills-heading" class="section__title">Ko'nikmalar</h2>
+                <div class="skills__grid">
+                    <!-- Skill Item 1 -->
+                    <div class="skill-card">
+                        <div class="skill-card__icon" aria-hidden="true">🐍</div>
+                        <h3 class="skill-card__title">Python Dasturlash</h3>
+                        <div class="skill-card__progress">
+                            <div class="skill-card__progress-bar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" role="progressbar">
+                                <span class="skill-card__progress-text">85%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Skill Item 2 -->
+                    <div class="skill-card">
+                        <div class="skill-card__icon" aria-hidden="true">📊</div>
+                        <h3 class="skill-card__title">Excel & Word</h3>
+                        <div class="skill-card__progress">
+                            <div class="skill-card__progress-bar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" role="progressbar">
+                                <span class="skill-card__progress-text">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Skill Item 3 -->
+                    <div class="skill-card">
+                        <div class="skill-card__icon" aria-hidden="true">🎨</div>
+                        <h3 class="skill-card__title">Photoshop</h3>
+                        <div class="skill-card__progress">
+                            <div class="skill-card__progress-bar" style="width: 88%" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" role="progressbar">
+                                <span class="skill-card__progress-text">88%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Skill Item 4 -->
+                    <div class="skill-card">
+                        <div class="skill-card__icon" aria-hidden="true">✨</div>
+                        <h3 class="skill-card__title">CorelDRAW</h3>
+                        <div class="skill-card__progress">
+                            <div class="skill-card__progress-bar" style="width: 87%" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100" role="progressbar">
+                                <span class="skill-card__progress-text">87%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Skill Item 5 -->
+                    <div class="skill-card">
+                        <div class="skill-card__icon" aria-hidden="true">📐</div>
+                        <h3 class="skill-card__title">Qo'llanilgan Matematika</h3>
+                        <div class="skill-card__progress">
+                            <div class="skill-card__progress-bar" style="width: 92%" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" role="progressbar">
+                                <span class="skill-card__progress-text">92%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio" aria-labelledby="portfolio-heading">
+            <div class="container">
+                <h2 id="portfolio-heading" class="section__title">Portfolio</h2>
+                
+                <!-- Telegram Channel Link -->
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <a href="https://t.me/+8QeA539Fd3tlY2Ey" target="_blank" rel="noopener noreferrer" class="btn btn--primary" style="display: inline-block; margin: 0 auto;">
+                        📢 Telegram Kanalimga Qo'shilish
+                    </a>
+                </div>
+                
+                <!-- Python Projects Category -->
+                <h3 class="portfolio-category-title">🐍 Python Loyihalari</h3>
+                <div class="portfolio__grid">
+                    <!-- Python Project 1 -->
+                    <article class="portfolio-card" data-portfolio-id="1">
+                        <div class="portfolio-card__image-wrapper">
+                            <img 
+                                src="python.jfif" 
+                                alt="Python loyihasi - Matematik kalkulyator"
+                                class="portfolio-card__image"
+                                loading="lazy"
+                                width="600"
+                                height="400">
+                            <div class="portfolio-card__overlay">
+                                <button class="portfolio-card__view-btn" aria-label="Loyiha tafsilotlarini ko'rish">
+                                    Loyihani ko'rish
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3 class="portfolio-card__title">Matematik Kalkulyator</h3>
+                            <p class="portfolio-card__description">Python dasturlash tilida yaratilgan matematik masalalar yechish dasturi. Kompleks hisob-kitoblar, formulalar bilan ishlash imkoniyati.</p>
+                            <div class="portfolio-card__tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Matematika</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Python Project 2 -->
+                    <article class="portfolio-card" data-portfolio-id="2">
+                        <div class="portfolio-card__image-wrapper">
+                            <img 
+                                src="excel.jfif" 
+                                alt="Python loyihasi - Ma'lumotlar tahlili"
+                                class="portfolio-card__image"
+                                loading="lazy"
+                                width="600"
+                                height="400">
+                            <div class="portfolio-card__overlay">
+                                <button class="portfolio-card__view-btn" aria-label="Loyiha tafsilotlarini ko'rish">
+                                    Loyihani ko'rish
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3 class="portfolio-card__title">Ma'lumotlar Tahlili</h3>
+                            <p class="portfolio-card__description">Excel fayllar bilan ishlash, ma'lumotlarni import qilish va tahlil qilish. Grafiklar va diagrammalar yaratish.</p>
+                            <div class="portfolio-card__tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Excel</span>
+                                <span class="tag">Data Analysis</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Python Project 3 -->
+                    <article class="portfolio-card" data-portfolio-id="3">
+                        <div class="portfolio-card__image-wrapper">
+                            <img 
+                                src="pycharm.jfif" 
+                                alt="Python loyihasi - Dasturlash loyihasi"
+                                class="portfolio-card__image"
+                                loading="lazy"
+                                width="600"
+                                height="400">
+                            <div class="portfolio-card__overlay">
+                                <button class="portfolio-card__view-btn" aria-label="Loyiha tafsilotlarini ko'rish">
+                                    Loyihani ko'rish
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3 class="portfolio-card__title">Python Dasturlash Loyihasi</h3>
+                            <p class="portfolio-card__description">Python dasturlash tilida yaratilgan amaliy loyiha. Funksional va samarali yechimlar taklif etilgan.</p>
+                            <div class="portfolio-card__tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Programming</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <!-- Photoshop Works Category -->
+                <h3 class="portfolio-category-title" style="margin-top: 4rem;">🎨 Photoshop Ishlari</h3>
+                <div class="portfolio__grid">
+                    <!-- Photoshop Work 1 - Yil Banneri -->
+                    <article class="portfolio-card" data-portfolio-id="4">
+                        <div class="portfolio-card__image-wrapper">
+                            <img 
+                                src="yil_bannaeri.jpg" 
+                                alt="Photoshop dizayni - Yil banneri"
+                                class="portfolio-card__image"
+                                loading="lazy"
+                                width="600"
+                                height="400">
+                            <div class="portfolio-card__overlay">
+                                <button class="portfolio-card__view-btn" aria-label="Loyiha tafsilotlarini ko'rish">
+                                    Loyihani ko'rish
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3 class="portfolio-card__title">Yil Banneri</h3>
+                            <p class="portfolio-card__description">Adobe Photoshopda yaratilgan yangi yil mavzusidagi banner dizayni. Ranglar va tipografiya kombinatsiyasi bilan ajralib turadi. Bayram mavzusiga mos dizayn.</p>
+                            <div class="portfolio-card__tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">Banner Design</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Photoshop Work 2 - suv uchun reklama yaratish -->
+                    <article class="portfolio-card" data-portfolio-id="5">
+                        <div class="portfolio-card__image-wrapper">
+                            <img 
+                                src="spritee.jpg" 
+                                alt="Photoshop dizayni - spritee reklamasini tayyorlash"
+                                class="portfolio-card__image"
+                                loading="lazy"
+                                width="600"
+                                height="400">
+                            <div class="portfolio-card__overlay">
+                                <button class="portfolio-card__view-btn" aria-label="Loyiha tafsilotlarini ko'rish">
+                                    Loyihani ko'rish
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3 class="portfolio-card__title">spritee reklamasini tayyorlash</h3>
+                            <p class="portfolio-card__description">Photoshopda yaratilgan "Yozning haqiqiy qutqaruvchisi shu! Sprite bilan bir qultum va hammasi zo‘r — aynan shu energiya rasmning o‘zida ham sezilib turibdi. Fresh va jozibali!</p>
+                            <div class="portfolio-card__tags">
+                                <span class="tag">Photoshop</span>
+                                <span class="tag">Photo Editing</span>
+                                <span class="tag">Graphic Design</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                
+                <!-- CorelDRAW Designs Category -->
+                <h3 class="portfolio-category-title" style="margin-top: 4rem;">✨ CorelDRAW Dizaynlari</h3>
+                <div class="portfolio__grid">
+                    <!-- CorelDRAW Design 1 -->
+                    <article class="portfolio-card" data-portfolio-id="6">
+                        <div class="portfolio-card__image-wrapper">
+                            <img 
+                                src="Kalendar12345.png" 
+                                alt="CorelDRAW dizayni - kalendar dizayni"
+                                class="portfolio-card__image"
+                                loading="lazy"
+                                width="600"
+                                height="400">
+                            <div class="portfolio-card__overlay">
+                                <button class="portfolio-card__view-btn" aria-label="Loyiha tafsilotlarini ko'rish">
+                                    Loyihani ko'rish
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3 class="portfolio-card__title">Reklama Dizayni</h3>
+                            <p class="portfolio-card__description">CorelDRAWda yaratilgan professional kalendar dizayni. Vektor grafikalar bilan ishlash, aniq chiziqlar va shakllar. Brending uchun moslashtirilgan.</p>
+                            <div class="portfolio-card__tags">
+                                <span class="tag">CorelDRAW</span>
+                                <span class="tag">calendar Design</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- CorelDRAW Design 2 -->
+                    <article class="portfolio-card" data-portfolio-id="7">
+                        <div class="portfolio-card__image-wrapper">
+                            <img 
+                                src="sayt uchun.png" 
+                                alt="CorelDRAW dizayni - Vektor grafikasi"
+                                class="portfolio-card__image"
+                                loading="lazy"
+                                width="600"
+                                height="400">
+                            <div class="portfolio-card__overlay">
+                                <button class="portfolio-card__view-btn" aria-label="Loyiha tafsilotlarini ko'rish">
+                                    Loyihani ko'rish
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3 class="portfolio-card__title">Vektor Dizayni</h3>
+                            <p class="portfolio-card__description">CorelDRAWda yaratilgan vektor grafik dizayn. Yuqori sifatli, kattalashtirilganda ham aniq ko'rinadi. Print va digital media uchun moslashtirilgan.</p>
+                            <div class="portfolio-card__tags">
+                                <span class="tag">CorelDRAW</span>
+                                <span class="tag">Vector Graphics</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- CorelDRAW Design 3 -->
+                    <article class="portfolio-card" data-portfolio-id="8">
+                        <div class="portfolio-card__image-wrapper">
+                            <img 
+                                src="vizitka.jpg" 
+                                alt="CorelDRAW dizayni"
+                                class="portfolio-card__image"
+                                loading="lazy"
+                                width="600"
+                                height="400">
+                            <div class="portfolio-card__overlay">
+                                <button class="portfolio-card__view-btn" aria-label="Loyiha tafsilotlarini ko'rish">
+                                    Loyihani ko'rish
+                                </button>
+                            </div>
+                        </div>
+                        <div class="portfolio-card__content">
+                            <h3 class="portfolio-card__title">CorelDRAW Dizayn Ishi</h3>
+                            <p class="portfolio-card__description">Corel DRAWda yaratilgan professional vizitka grafik dizayn. Vektor asosida yaratilgan, yuqori sifatli va professional ko'rinishga ega.</p>
+                            <div class="portfolio-card__tags">
+                                <span class="tag">Corel DRAW</span>
+                                <span class="tag"> vizitka Design</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials" aria-labelledby="testimonials-heading">
+            <div class="container">
+                <h2 id="testimonials-heading" class="section__title">Izohlar</h2>
+                <div class="testimonials__slider" role="region" aria-label="Testimonials carousel">
+                    <div class="testimonials__track">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card testimonials__slide testimonials__slide--active">
+                            <div class="testimonial-card__quote">
+                                <p>"Rahnamo Odiljonova bilan ishlash juda qiziqarli edi. Tafsilotlarga e'tibor va ijodiy yechimlar bizning kutganimizdan ham yuqori darajada bo'ldi."</p>
+                            </div>
+                            <div class="testimonial-card__author">
+                                <div class="testimonial-card__author-name">John Doe</div>
+                                <div class="testimonial-card__author-role">CEO, Company Name</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card testimonials__slide">
+                            <div class="testimonial-card__quote">
+                                <p>"Professional, ishonchli va innovatsion. Rahnamo Odiljonova bizga kerakli bo'lgan narsani vaqtida va byudjet doirasida taqdim etdi."</p>
+                            </div>
+                            <div class="testimonial-card__author">
+                                <div class="testimonial-card__author-name">Jane Smith</div>
+                                <div class="testimonial-card__author-role">Design Lead, Another Company</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card testimonials__slide">
+                            <div class="testimonial-card__quote">
+                                <p>"Loyihaning butun davomida ajoyib ish sifatiga ega va zo'r muloqot. Yuqori darajada tavsiya etiladi!"</p>
+                            </div>
+                            <div class="testimonial-card__author">
+                                <div class="testimonial-card__author-name">Mike Johnson</div>
+                                <div class="testimonial-card__author-role">Project Manager, Tech Corp</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slider Controls -->
+                    <div class="testimonials__controls">
+                        <button class="testimonials__btn testimonials__btn--prev" aria-label="Previous testimonial">
+                            ←
+                        </button>
+                        <button class="testimonials__btn testimonials__btn--next" aria-label="Next testimonial">
+                            →
+                        </button>
+                    </div>
+                    
+                    <!-- Slider Indicators -->
+                    <div class="testimonials__indicators" role="tablist" aria-label="Testimonial slides">
+                        <button class="testimonials__indicator testimonials__indicator--active" aria-label="Go to slide 1" role="tab" aria-selected="true" data-slide="0"></button>
+                        <button class="testimonials__indicator" aria-label="Go to slide 2" role="tab" aria-selected="false" data-slide="1"></button>
+                        <button class="testimonials__indicator" aria-label="Go to slide 3" role="tab" aria-selected="false" data-slide="2"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        
+        <section id="contact" class="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <h2 id="contact-heading" class="section__title">Bog'lanish</h2>
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <p class="contact__text">Hamkorlik yoki boshqa savollar uchun men bilan bog'lanishdan tortinmang.</p>
+                        <div class="contact__social">
+                            <a href="https://instagram.com/odiljonova.0511" 
+                               class="contact__social-link" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               aria-label="Visit Instagram profile">
+                                Instagram
+                            </a>
+                            <a href="https://t.me/odiljonova_005" 
+                               class="contact__social-link" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               aria-label="Visit Telegram profile">
+                                Telegram
+                            </a>
+                            <a href="mailto:odiljonovarahnamoxon@gmail.com" 
+                               class="contact__social-link" 
+                               aria-label="Send email">
+                                Email
+                            </a>
+                            <a href="tel:+998901234567" 
+                               class="contact__social-link" 
+                               aria-label="Telefon raqami">
+                                📱 Telefon
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact__form" id="contact-form" novalidate aria-labelledby="contact-heading">
+                        <div class="form__group">
+                            <label for="contact-name" class="form__label">Ism</label>
+                            <input 
+                                type="text" 
+                                id="contact-name" 
+                                name="name" 
+                                class="form__input" 
+                                required 
+                                aria-required="true"
+                                aria-invalid="false">
+                            <span class="form__error" id="name-error" role="alert" aria-live="polite"></span>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="contact-email" class="form__label">Email</label>
+                            <input 
+                                type="email" 
+                                id="contact-email" 
+                                name="email" 
+                                class="form__input" 
+                                required 
+                                aria-required="true"
+                                aria-invalid="false">
+                            <span class="form__error" id="email-error" role="alert" aria-live="polite"></span>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="contact-phone" class="form__label">Telefon raqami</label>
+                            <input 
+                                type="tel" 
+                                id="contact-phone" 
+                                name="phone" 
+                                class="form__input" 
+                                placeholder="+998901234567"
+                                aria-required="false"
+                                aria-invalid="false">
+                            <span class="form__error" id="phone-error" role="alert" aria-live="polite"></span>
+                        </div>
+                        
+                        <div class="form__group">
+                            <label for="contact-message" class="form__label">Xabar</label>
+                            <textarea 
+                                id="contact-message" 
+                                name="message" 
+                                class="form__textarea" 
+                                rows="5" 
+                                required 
+                                aria-required="true"
+                                aria-invalid="false"></textarea>
+                            <span class="form__error" id="message-error" role="alert" aria-live="polite"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn--primary form__submit">Xabar yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__copyright">&copy; <span id="current-year"></span> Rahnamo Odiljonova. Barcha huquqlar himoyalangan.</p>
+                <nav class="footer__nav" aria-label="Footer navigation">
+                    <a href="#home" class="footer__link">Bosh sahifa</a>
+                    <a href="#about" class="footer__link">Men haqimda</a>
+                    <a href="#portfolio" class="footer__link">Portfolio</a>
+                    <a href="#contact" class="footer__link">Bog'lanish</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Portfolio Modal -->
+    <div class="modal" id="portfolio-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal__overlay" aria-label="Close modal"></div>
+        <div class="modal__content">
+            <button class="modal__close" aria-label="Close modal">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <div class="modal__body">
+                <img class="modal__image" src="" alt="" id="modal-image">
+                <h2 class="modal__title" id="modal-title"></h2>
+                <p class="modal__description" id="modal-description"></p>
+                <div class="modal__code" id="modal-code" style="display: none;"></div>
+                <div class="modal__tags" id="modal-tags"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body><script>
+    // Telegram bot orqali xabar yuborish
+    document.getElementById("contact-form").addEventListener("submit", function(e) {
+        e.preventDefault(); // formani default yuborilishini to'xtatadi
+    
+        const name = document.getElementById("contact-name").value.trim();
+        const email = document.getElementById("contact-email").value.trim();
+        const phone = document.getElementById("contact-phone").value.trim();
+        const message = document.getElementById("contact-message").value.trim();
+    
+        const telegramMessage = `
+    Ism: ${name}
+    Email: ${email}
+    Telefon: ${phone}
+    Xabar: ${message}
+    `;
+    
+        const botToken = "7948725547:AAHvhf00L87y-UiEHsswnMN7PrdZ7cuoi9U";
+        const chatId = "5400562633"; // <-- o'zingizning Telegram IDingiz
+    
+        const url = `https://api.telegram.org/bot${botToken}/sendMessage?chat_id=${chatId}&text=${encodeURIComponent(telegramMessage)}`;
+    
+        fetch(url)
+            .then(response => response.json())
+            .then(data => {
+                if(data.ok){
+                    alert("Xabaringiz muvaffaqiyatli yuborildi!");
+                    document.getElementById("contact-form").reset();
+                } else {
+                    alert("Xabar yuborishda xatolik yuz berdi.");
+                }
+            })
+            .catch(error => {
+                console.error("Xatolik:", error);
+                alert("Xabar yuborishda xatolik yuz berdi.");
+            });
+    });
+    </script>
+    
+</html>
